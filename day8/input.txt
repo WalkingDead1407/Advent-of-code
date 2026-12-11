@@ -1,0 +1,4 @@
+Seed: rbpvndfg
+Password start: 1626
+Password length: 16
+
